@@ -4,20 +4,19 @@ A full-stack web application to scrape, manage, and display quotes with image su
 
 ## Features
 
-- ✅ **Web Scraping**: Automated scraping from quotes.toscrape.com (100 quotes, 10 pages)
-- ✅ **User Authentication**: Login/Register with Remember Me functionality
-- ✅ **Role-Based Access**: Admin and Author roles with different permissions
-- ✅ **Quote Management**: Approve, reject, and delete quotes (Admin)
-- ✅ **Quote Editing**: Authors can modify quote content
-- ✅ **Image Upload**: Multiple images per quote (1MB limit, 500x500 resize)
-- ✅ **Public Quotes Page**: Display approved quotes with random cover images
-- ✅ **Confirmation Dialogs**: All destructive actions require confirmation
+- **Web Scraping**: Automated scraping from quotes.toscrape.com (100 quotes, 10 pages)
+- **User Authentication**: Login/Register with Remember Me functionality
+- **Role-Based Access**: Admin and Author roles with different permissions
+- **Quote Management**: Approve, reject, and delete quotes (Admin)
+- **Quote Editing**: Authors can modify quote content
+- **Image Upload**: Multiple images per quote (1MB limit, 500x500 resize)
+- **Public Quotes Page**: Display approved quotes with random cover images
+- **Confirmation Dialogs**: All destructive actions require confirmation
 
 ## Tech Stack
 
 - **Backend**: Python FastAPI + SQLAlchemy + SQLite
 - **Frontend**: Next.js 15 + TypeScript + Tailwind CSS
-- **UI Components**: Magic UI inspired components with Framer Motion
 - **Authentication**: JWT + HTTP-only cookies for Remember Me
 
 ## Quick Start

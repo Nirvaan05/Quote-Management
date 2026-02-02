@@ -1,0 +1,36 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: quotes-backend
+    ports:
+      - "8001:8000"
+    env_file:
+      - ./backend/.env
+    networks:
+      - quotes-network
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: quotes-frontend
+    ports:
+      - "3001:3000"
+    env_file:
+      - ./frontend/.env.local
+    depends_on:
+      - backend
+    networks:
+      - quotes-network
+    restart: unless-stopped
+
+volumes:
+  backend-data:
+
+
+networks:
+  quotes-network:
+    driver: bridge
